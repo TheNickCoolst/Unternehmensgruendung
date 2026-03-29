@@ -1,0 +1,49 @@
+Free User Feedback Tools - Recording Limits Comparison
+=======================================================
+
+Hotjar Free Tier
+----------------
+- Pageviews: 1,000/month
+- Recordings: Limited to 1 recording at a time (no simultaneous recordings)
+- Websites: 1
+- Data retention: 30 days
+- Heatmaps: 1
+- Team members: 1
+- Note: Hotjar is now part of Contentsquare. Free forever plan available.
+
+
+Mouseflow Free Tier
+-------------------
+- Recordings: 500/month
+- Websites: 1
+- Data retention: 30 days
+- Features: Basic session recording, heatmaps, funnels
+
+
+Lucky Orange Free Tier
+----------------------
+- Sessions: 100/month
+- Data retention: 30 days
+- Features: Unlimited heatmaps, 1 survey, live chat, dashboard insights
+
+
+Useberry Free Tier
+------------------
+- Responses: 10/month
+- Projects: 1
+- Versions: 3/project
+- Seats: 1 (can add up to 20 viewers)
+- Features: Prototype testing, usability testing, basic templates
+
+
+Summary - Recording/Session Limits
+-----------------------------------
+Tool       | Free Limit        | Data Retention
+-----------|-------------------|----------------
+Hotjar     | 1,000 pageviews   | 30 days
+Mouseflow | 500 recordings     | 30 days
+Lucky Orange | 100 sessions    | 30 days
+Useberry  | 10 responses       | N/A (usability testing)
+
+
+Last updated: March 2026

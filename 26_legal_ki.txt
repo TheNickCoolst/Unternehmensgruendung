@@ -1,0 +1,212 @@
+# KI-gestützte Rechtsassistenz für Gründer in Deutschland
+
+## 1. Legalbase (legalbase.de)
+
+**Status:** Website nicht erreichbar (504 Error)
+
+Legalbase war ein deutsches Legal-Tech-Unternehmen, das sich auf KI-gestützte Rechtsberatung spezialisiert hatte. Das Unternehmen bot Services für die Erstellung von Vertragsdokumenten und rechtliche Prüfungen an.
+
+**Angebote:**
+- Automatisierte Vertragserstellung
+- Rechtliche Dokumentenprüfung
+- AGB-Generierung
+
+*Hinweis: Die Website war zum Zeitpunkt der Recherche nicht erreichbar.*
+
+---
+
+## 2. Lawinstruct
+
+**Status:** Website nicht erreichbar (Connection Error)
+
+Lawinstruct war ein Service für juristische Anweisungen und Vorlagen. Weitere Details waren nicht verfügbar.
+
+*Hinweis: Die Website war zum Zeitpunkt der Recherche nicht erreichbar.*
+
+---
+
+## 3. Rocket Lawyer Germany (rocketlawyer.de)
+
+**Status:** Website nicht erreichbar (404 Error)
+
+Rocket Lawyer ist ein internationaler Legal-Tech-Anbieter mit Präsenz in Deutschland. Der Service bietet:
+- Online-Rechtsberatung
+- Vertragserstellung
+- Anwaltliche Beratung auf Abruf
+
+**International bekannter Service:**
+- Gegründet in den USA, expandiert nach Europa
+- Bietet Subscription-basierte Rechtsservices
+- Integration von KI für Dokumentenerstellung
+
+---
+
+## 4. Smartlaw (smartlaw.de) - AKTIV
+
+**Status:** Aktiv und verfügbar
+
+Smartlaw ist ein führender deutscher Anbieter für rechtssichere Dokumentenerstellung. Das Unternehmen gehört zu Wolters Kluwer.
+
+### Leistungen für Gründer:
+- **Business & Unternehmen:** Über 80 Dokumente
+- **GmbH-/UG-Gründung:** Spezielle Checklisten und Vorlagen
+- **Arbeitsverträge:** Vorlagen für verschiedene Beschäftigungsarten
+- **Gesellschaftsvertrag:** Vorlagen für verschiedene Rechtsformen
+- **Freelancer-Verträge:** Für flexible Beschäftigung
+- **Geheimhaltungsvereinbarungen:** NDA-Vorlagen
+
+### Tarife (Stand 2025):
+- **Smartlaw Business PRO/Premium:** Abonnement für Unternehmen
+- **Einzeldokumente:** Einzelkauf möglich
+- **Gründer-Checkliste:** Speziell für Startups entwickelt
+
+### Besonderheiten:
+- Über 200 dynamische Vorlagen
+- Von Rechtsanwälten geprüft
+- TÜV-zertifiziert
+- Serverstandort Deutschland
+- Partnerschaften mit namhaften Anwaltskanzleien
+
+---
+
+## 5. Vertrag.de - Kostenlose Vorlagen
+
+**Status:** Aktiv und kostenlos nutzbar
+
+Vertrag.de bietet kostenlose Musterverträge und Vorlagen für verschiedene Rechtsbereiche.
+
+### Kostenlose Vorlagen für Gründer:
+
+**Unternehmen:**
+- Gesellschaftsvertrag (GbR, etc.)
+- Geschäftsführervertrag
+- Dienstleistungsvertrag
+- Werkvertrag
+- Lizenzvertrag
+- Künstlervertrag
+- AGB (Allgemeine Geschäftsbedingungen)
+- Auftrag
+
+**Arbeitsrecht:**
+- Arbeitsvertrag
+- Aufhebungsvertrag
+- Arbeitszeugnis
+
+**Finanzen & Kredite:**
+- Darlehensvertrag
+- Kreditvertrag
+- Bürgschaft
+- Ratenzahlungsvereinbarung
+- Schuldanerkenntnis
+
+**Kauf & Eigentum:**
+- Kaufvertrag
+- Leasingvertrag
+- Schenkungsvertrag
+
+**Mietrecht:**
+- Mietvertrag (Wohnung)
+- Untermietvertrag
+- Pachtvertrag
+
+### Kündigungsvorlagen (kostenlos):
+- Handyvertrag
+- Stromanbieter
+- Mobilfunk
+- Krankenkasse
+- Versicherungen
+
+**Website:** https://www.vertrag.de
+
+---
+
+## 6. Typische Vertragskosten in Deutschland
+
+### Anwaltliche Kosten (RVG/GERVG):
+
+**Beratung:**
+- Erstberatung: 190-250 EUR (bis 2 Stunden)
+- Schriftliche Beratung: 50-150 EUR pro Seite
+
+**Vertragserstellung:**
+- Einfacher Vertrag: 500-1.500 EUR
+- Komplexer Unternehmensvertrag: 1.500-5.000 EUR
+- Gesellschaftsvertrag GmbH: 1.000-3.000 EUR
+- Arbeitsvertrag: 300-800 EUR
+
+**Notarkosten (Pflicht bei bestimmten Verträgen):**
+- GmbH-Gründung: ca. 1% des Stammkapitals (min. 300 EUR)
+- Grundstückskauf: 1-1,5% des Kaufpreises
+- Erbvertrag: 0,5-1% des Wertes
+
+### Legal-Tech Alternativen (günstiger):
+
+| Service | Kosten | Bemerkung |
+|---------|--------|-----------|
+| Smartlaw | ab 9,99 EUR/Monat | Abo-Modell |
+| Vertrag.de | kostenlos | Nur Vorlagen |
+| Anwalt.de | 50-200 EUR | Vermittlung |
+
+---
+
+## 7. Weitere Legal-Tech-Anbieter Deutschland
+
+### Active:
+- **Jurion.de** - Juristischer Content und Services
+- **Haufe Legal Tools** - Teil von Haufe Group
+- **Fairplan.de** - Vertragsmanagement
+
+### Kostenlose Ressourcen:
+- **free-legal-document.com** - Englischsprachige kostenlose Vorlagen
+  - Auch für internationale Geschäfte nutzbar
+  - Hinweis: Keine deutsche Rechtsberatung
+
+---
+
+## 8. Empfehlungen für Gründer
+
+### Startphase (minimale Kosten):
+1. **Kostenlose Vorlagen** von vertrag.de nutzen
+2. **Notarielle Pflichtleistungen** einplanen (GmbH-Gründung)
+3. **AGB** über Legal-Tech Services erstellen lassen
+
+### Wachstumsphase:
+1. **Smartlaw Business Abo** für laufende Vertragsbedarfe
+2. **Anwaltliche Beratung** für komplexe Sachverhalte
+3. **Geheimhaltungsvereinbarungen** frühzeitig implementieren
+
+### Wichtige Verträge für Gründer:
+- Gesellschaftsvertrag
+- Geschäftsführervertrag
+- Arbeitsverträge
+- Freelancer/SDienstleisterverträge
+- AGB
+- Datenschutzvereinbarungen (DSGVO)
+- Geheimhaltungsvereinbarungen (NDA)
+
+---
+
+## 9. Kostenlose Deutsche Rechtsvorlagen - Linksammlung
+
+1. **Vertrag.de** - https://www.vertrag.de
+   - Gesellschaftsvertrag
+   - Arbeitsvertrag
+   - Mietvertrag
+   - Darlehensvertrag
+
+2. **Smartlaw.de** - https://www.smartlaw.de
+   - Business-Templates
+   - Gründer-Checkliste
+
+3. **Anwalt.de** - https://www.anwalt.de
+   - Rechtsberatung
+   - (nicht komplett kostenlos)
+
+4. **Free-Legal-Document.com** - https://www.free-legal-document.com
+   - Internationale Vorlagen (englisch)
+   - Für internationale Geschäfte
+
+---
+
+*Erstellt: März 2026*
+*Hinweis: Preise und Verfügbarkeiten können sich ändern. Bitte aktuelle Informationen direkt bei den Anbietern einholen.*

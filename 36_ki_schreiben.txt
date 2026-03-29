@@ -1,0 +1,56 @@
+VERGLEICH: KOSTENLOSE KI-SCHREIBTOOLS
+=====================================
+
+Stand: Maerz 2026
+
+1. CHATGPT FREE (OpenAI)
+------------------------
+Word-Limit: Ca. 2.000-4.000 Wörter pro Antwort (modellabhaengig)
+Modell: GPT-3.5 (nach GPT-4o launch teilweise eingeschraenkt)
+Qualitaet: Gut fuer alltags, kurze Texte; bei laengeren Aufsaetzen manchmal Wiederholungen
+Einschraenkungen: Usage-Limits zu Spitzenzeiten, kein Zugang zu neuesten Features
+Kosten: Kostenlos
+
+
+2. CLAUDE FREE (Anthropic)
+--------------------------
+Word-Limit: Ca. 5.000 Wörter pro Nachricht
+Modell: Claude 3 Haiku (schnellstes Modell, aber begrenzte Faehigkeiten)
+Qualitaet: Sehr gut fuer kreatives Schreiben, analytische Texte; weniger Fuelle als Pro-Modelle
+Einschraenkungen: Taegliche Message-Limits (variieren nach Nutzung)
+Kosten: Kostenlos
+
+
+3. GEMINI FREE (Google)
+-----------------------
+Word-Limit: Ca. 4.096 Tokens (~3.000 Woerter) pro Anfrage
+Modell: Gemini 1.5 Flash (haeufig in kostenloser Version)
+Qualitaet: Gut fuer strukturierte Texte, Zusammenfassungen; stark bei Recherche
+Einschraenkungen: Limitiert in Google AI Studio; komplexere Anfragen erfordern kostenpflichtige Version
+Kosten: Kostenlos
+
+
+4. NOTION AI (Testphase)
+------------------------
+Word-Limit: Kein explizites Word-Limit, aber blockbasiert (ca. 2.000 Zeichen pro Block)
+Qualitaet: Gut fuer produktivitaetsorientiertes Schreiben, Brainstorming, To-do-Listen
+Einschraenkungen: Nur 20 kostenlose AI-Einheiten (Opens in September 2024); danach kostenpflichtiges Abo
+Kosten: Kostenlose Testphase (begrenzt)
+
+
+5. CANVA AI (Free-Tier)
+------------------------
+Word-Limit: Textgenerator ca. 500 Wörter pro Generierung
+Qualitaet: Gut fuer Social-Media-Texte, Prasentationen; visuell orientiert
+Einschraenkungen: AI-Features mostly in Pro/Premium; Magic Write nur begrenzt kostenlos
+Kosten: Teilweise kostenlos (eingeschraenkt)
+
+
+FAZIT
+-----
+Bestes Preis-Leistungs-Verhaeltnis: Claude Free (hoehere Word-Limits, bessere Schreibqualitaet)
+Fuer kurze Texte/Snippets: Canva AI oder ChatGPT
+Fuer laengere Aufsaetze: Claude Free oder Gemini Free
+Fuer Produktivitaet/Organisation: Notion AI (wenn Testphase verfuegbar)
+
+Hinweis: Alle Tools aendern regelmaessig ihre Konditionen. Bitte aktuelle Webseiten pruefen.

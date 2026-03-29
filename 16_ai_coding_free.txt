@@ -1,0 +1,99 @@
+Free AI Coding Tools Comparison
+=================================
+Last updated: March 2026
+
+1. CLAUDE CODE
+--------------
+Free tier: No free tier. Requires Claude subscription (Pro $20/mo) or Anthropic Console account.
+
+Desktop app: Requires paid subscription
+Terminal CLI: Free with Claude subscription or third-party provider
+VS Code extension: Free with Claude subscription or third-party provider
+
+Key features (with paid subscription):
+- Codebase editing, file operations, git integration
+- MCP (Model Context Protocol) connections
+- Multi-agent teams
+- Slack integration, GitHub Actions, Chrome debugging
+
+
+2. CURSOR
+---------
+Hobby (Free):
+- Limited Agent requests
+- Limited Tab completions
+- No credit card required
+
+Pro ($20/mo):
+- Extended limits on Agent requests
+- Access to frontier models (Claude 4, GPT-5, Gemini)
+- MCPs, skills, and hooks
+- Cloud agents
+- $20 API usage included per month
+
+Pro+ ($60/mo): Everything in Pro + 3x usage on all models
+Ultra ($200/mo): Everything in Pro + 20x usage
+
+
+3. GITHUB COPILOT
+-----------------
+Free:
+- 50 agent mode or chat requests per month
+- 2,000 completions per month
+- Access to Haiku 4.5, GPT-5 mini
+- Copilot CLI
+- No credit card required
+
+Pro ($10/mo):
+- Copilot coding agent
+- Claude and Codex on GitHub and VS Code
+- 300 premium requests
+- Unlimited agent mode and chats with GPT-5 mini
+- Unlimited inline suggestions
+
+Pro+ ($39/mo):
+- Everything in Pro
+- Access to Claude Opus 4.6 and all models
+- 5x premium requests vs Pro
+
+
+4. REPLIT
+---------
+Starter (Free):
+- Free daily Agent credits
+- Free credits for AI integrations
+- Publish 1 app
+- Limited Agent intelligence
+
+Core ($20/mo):
+- $25 monthly credits
+- Up to 5 collaborators
+- Unlimited workspaces
+- Autonomous long builds
+- Remove "Made with Replit" badge
+
+Pro ($95-100/mo):
+- $100 monthly credits
+- Up to 15 collaborators, 50 viewers
+- Access to most powerful models
+- Private deployments
+- Database restore up to 28 days
+
+Enterprise (Custom): Everything in Pro + SSO/SAML, advanced privacy, single-tenant environments
+
+
+SUMMARY TABLE
+-------------
+| Tool         | Free Limits                                  | Paid Plans From |
+|--------------|----------------------------------------------|-----------------|
+| Claude Code  | None (requires subscription)                 | $20/mo          |
+| Cursor       | Limited agent requests, tab completions       | $20/mo          |
+| Copilot      | 50 chats + 2,000 completions/month           | $10/mo          |
+| Replit       | Daily agent credits, 1 app, limited AI       | $20/mo          |
+
+RECOMMENDATIONS
+---------------
+- Best free tier: GitHub Copilot (50 chats + 2,000 completions)
+- Best for IDE integration: Cursor or Copilot
+- Best for cloud development: Replit
+- Best overall value: Copilot Pro at $10/mo

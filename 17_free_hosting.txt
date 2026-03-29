@@ -1,0 +1,115 @@
+Free Hosting Comparison: Vercel, Netlify, Cloudflare Pages, GitHub Pages
+==============================================================================
+
+VERCEL (Hobby - Free Forever)
+-----------------------------------------------------------------------------
+Serverless Functions:
+  - Invocations: 1M / month
+  - Active CPU: 4 hours / month
+  - Provisioned Memory: 360 GB-hrs / month
+  - Edge Requests: 1M / month
+  - No builds included (build minutes not available on free tier)
+
+Bandwidth:
+  - Fast Data Transfer: 100 GB / month
+  - Edge Requests: 1M / month
+
+Build Minutes:
+  - NOT AVAILABLE on free tier (no build minutes)
+
+Other Limits:
+  - Unlimited deployments
+  - 1 developer seat
+  - 1 project (with 2 microfrontends)
+  - Runtime logs: 1 hour
+  - No build minutes, no custom environments, no skew protection
+
+
+NETLIFY (Free Plan)
+-----------------------------------------------------------------------------
+Serverless Functions:
+  - Compute: Uses credits system (5 credits per GB-hour)
+  - 300 credits included per month
+  - Web requests: 3 credits per 10k requests
+
+Bandwidth:
+  - Bandwidth: 10 credits per GB
+  - 300 credits total per month
+
+Build Minutes:
+  - 1 concurrent build
+  - No specific build minutes limit (uses credit system)
+  - 1 Preview Server
+
+Other Limits:
+  - 1 free member
+  - Unlimited deploy previews
+  - 1-day observability history
+  - Functions log retention: 24 hours
+
+
+CLOUDFLARE PAGES (Free Plan)
+-----------------------------------------------------------------------------
+Serverless Functions (Pages Functions):
+  - Workers Free plan: 100,000 requests/day
+  - 10ms CPU time per invocation
+  - No duration limit
+  - Uses Workers (Functions) billing
+
+Bandwidth:
+  - Unlimited (no egress charges)
+  - Static assets: free and unlimited
+
+Build Minutes:
+  - 500 builds per month
+  - Build timeout: 20 minutes
+  - Unlimited preview deployments
+
+Other Limits:
+  - 100 custom domains per project
+  - 20,000 files per site (25 MiB max file size)
+  - 2,000 static redirects + 100 dynamic redirects
+  - 100 header rules
+
+
+GITHUB PAGES (Free)
+-----------------------------------------------------------------------------
+Serverless Functions:
+  - NOT AVAILABLE - Static site hosting only
+  - No server-side processing
+
+Bandwidth:
+  - Soft limit: 100 GB/month (GitHub may enforce)
+  - Recommended limit: 100 GB or less per month
+
+Build Minutes:
+  - Uses GitHub Actions
+  - 2,000 minutes/month free for public repos (shared with Actions)
+  - Private repos: 500 minutes/month free
+
+Other Limits:
+  - 1 site per user/organization account
+  - 1 site per repository (project sites)
+  - Repository size limit: 1 GB
+  - Max 100 MB per file
+  - Must use static HTML/CSS/JS (Jekyll built-in)
+
+
+SUMMARY COMPARISON
+================================================================================
+
+| Feature              | Vercel      | Netlify      | Cloudflare   | GitHub Pages |
+|---------------------|-------------|--------------|--------------|-------------|
+| Serverless Funcs    | 1M/month    | Credit-based | 100k/day     | NONE        |
+| Bandwidth           | 100 GB/mo   | Credit-based | Unlimited    | ~100 GB/mo  |
+| Build Minutes       | 0 (none)    | Credit-based | 500/mo       | 2k/mo (A)  |
+| Custom Domains      | Unlimited   | Unlimited    | 100/project  | 1 per repo  |
+| Max File Size       | -           | -            | 25 MiB       | 100 MB      |
+
+(A) = Uses GitHub Actions minutes, shared with CI/CD
+
+RECOMMENDATIONS:
+- Static sites only: GitHub Pages (free, generous limits)
+- Serverless + modern framework: Vercel (best DX, no builds on free)
+- Serverless + no builds needed: Cloudflare Pages (500 builds/mo)
+- Simple projects: Netlify (credit system can be limiting)

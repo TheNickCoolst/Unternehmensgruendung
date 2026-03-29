@@ -1,0 +1,71 @@
+Free Customer Support Tools Comparison
+========================================
+
+1. INTERCOM
+-----------
+Free Tier: 14-day trial only (no permanent free plan)
+Price: Essential plan starts at $29/seat/month (billed annually)
+AI: Fin AI Agent at $0.99 per outcome
+Chat Limit: Unlimited on all plans
+Seats: Need at least 1 seat
+Features (free trial): Messenger, shared inbox, help center, basic reporting
+Note: No permanent free option; requires paid subscription after trial
+
+
+2. CRISP
+--------
+Free Tier: Forever free
+Price: Mini $45/mo, Essentials $95/mo, Plus $295/mo
+Chat Limit: Unlimited conversations on all plans
+Seats: 2 seats (free), up to 4 (Mini), 10 (Essentials), 20+ (Plus)
+AI Credits: None on free plan ($5 credits on Mini, $25 on Essentials, $75 on Plus)
+Features (free): Chat widget, shared inbox, mobile apps, chat SDKs, contact form,
+                 e-commerce integrations (Shopify, WooCommerce, etc.), push notifications
+Customer Profiles: 100 (free)
+Note: "We run on Crisp" watermark on free plan
+
+
+3. TAWK.TO
+----------
+Free Tier: 100% FREE forever (no catch)
+Price: $0 (paid add-ons optional)
+Chat Limit: Unlimited (conversations, agents, history)
+Seats: Unlimited agents
+AI: AI Assist available as paid add-on
+Features (free): Live chat, email ticketing, knowledge base, CRM, chat pages,
+                 45+ languages, JavaScript API, video/voice (paid add-on),
+                 screen sharing, unlimited history, ban visitors, file transfer,
+                 detailed reporting, geo IP tracking
+Limitations: "Powered by tawk.to" branding (can be removed with paid add-on)
+             Video/voice is paid add-on
+Note: 99% of users use it free; 1% pay for add-ons
+
+
+4. ZAMMAD
+---------
+Free Tier: 30-day trial only (no permanent free plan)
+Price: Starter €7/mo, Professional €16/mo, Plus €25/mo (hosted)
+Chat Limit: Varies by plan
+Seats: Max 5 (Starter), 35 (Professional), Unlimited (Plus)
+AI: Optional AI features at €0.03 per AI call
+Features (30-day trial): Full Professional features during trial
+Paid Features: Email, web form, SMS (Starter); + Chat, Telegram (Professional);
+                + Phone, Facebook, WhatsApp (Plus)
+Knowledge Base: Monolingual (Professional), Multilingual (Plus)
+Self-hosted: Free (but user manages infrastructure)
+
+SUMMARY
+=======
+Tool       | Free Forever | Unlimited Chat | Unlimited Agents | Key Limitation
+------------|--------------|----------------|------------------|-------------------
+Intercom   | NO (14d trial)| YES            | NO (min 1 seat)  | Requires paid subscription
+Crisp      | YES          | YES            | NO (2 seats)     | Watermark + limited seats/profiles
+tawk.to    | YES          | YES            | YES              | Watermark, no advanced AI (paid)
+Zammad     | NO (30d trial)| YES            | NO (5 max)       | No free permanent plan
+
+BEST FOR:
+- Tightest budget / true free forever: tawk.to
+- Need more than 2 agents + profiles: tawk.to (truly unlimited)
+- Need e-commerce integrations: Crisp (free has Shopify/WooCommerce)
+- Need email ticketing + knowledge base: tawk.to (all free)
+- Willing to pay for AI features: Compare paid plans (Crisp/Intercom/Zammad)

@@ -1,0 +1,113 @@
+# Free Landing Page Builders for MVP Validation
+
+## 1. Carrd (Free)
+**Best for: Ultra-fast, single-page MVP landing pages**
+
+| Pros | Cons |
+|------|------|
+| Extremely simple and fast setup | Only 1 page per site |
+| Clean, responsive templates included | Limited customization |
+| No credit card required | No built-in forms on free plan |
+| Custom domain support | No analytics |
+| Lightweight, fast loading | Limited design flexibility |
+
+**Free Plan Limits:** 1 site, carrd.co subdomain, basic templates
+**MVP Verdict:** Great for quick validation pages. One-page limit is fine for most MVPs.
+
+---
+
+## 2. GitHub Pages + Templates
+**Best for: Developers or budget-conscious technical founders**
+
+| Pros | Cons |
+|------|------|
+| 100% free, no limits | Requires git/technical knowledge |
+| Custom domain support (free SSL) | No backend/forms |
+| Many free HTML templates | Manual updates via code |
+| Fast and reliable | No visual editor |
+| No bandwidth limits | You maintain the code |
+
+**Free Plan Limits:** Public repos only, 1 site per account
+**MVP Verdict:** Best value but steep learning curve for non-technical founders. Combine with Formspree for forms.
+
+---
+
+## 3. WordPress.com (Free)
+**Best for: Content-heavy MVPs or blogs**
+
+| Pros | Cons |
+|------|------|
+| Familiar CMS interface | Ads displayed on free site |
+| Many free themes | yoursite.wordpress.com subdomain |
+| Plugin ecosystem (paid plans) | 1GB storage limit |
+| Large community | Limited features on free plan |
+| Built-in blog capability | Requires paid plan for custom domain |
+
+**Free Plan Limits:** WordPress subdomain, 1GB storage, limited themes, ads shown
+**MVP Verdict:** Free plan has too many constraints for MVP. Paid plans start at $4/mo but add complexity.
+
+---
+
+## 4. Webflow (Starter - Free)
+**Best for: Non-coders wanting professional designs**
+
+| Pros | Cons |
+|------|------|
+| Visual drag-and-drop editor | 2 pages max on free plan |
+| Professional templates included | Webflow.io subdomain only |
+| Responsive by default | "Made in Webflow" badge |
+| Good for complex layouts | 1GB bandwidth limit |
+| Built-in forms (50 lifetime) | Steeper learning curve than Carrd |
+
+**Free Plan Limits:** 2 pages, webflow.io subdomain, 1GB bandwidth, 50 form submits
+**MVP Verdict:** Best visual editor experience. Limitations are reasonable for MVP validation.
+
+---
+
+## Ranking for MVP Validation
+
+### 1. **Carrd** (Recommended)
+- Fastest to launch
+- Clean, professional look
+- Sufficient for most single-page MVPs
+- Cost: $0
+
+### 2. **Webflow**
+- Best design flexibility
+- Visual editor without code
+- Good if you need more than one page
+- Cost: $0 (with limitations)
+
+### 3. **GitHub Pages + Templates**
+- Best for technical founders
+- Most powerful and flexible
+- Zero cost
+- Cost: $0
+
+### 4. **WordPress.com Free**
+- Not recommended for MVP
+- Too many limitations
+- Ads hurt credibility
+- Cost: $0 (but limited)
+
+---
+
+## Recommendation
+
+**For most MVP validations: Start with Carrd**
+- Launch in hours, not days
+- Professional appearance
+- Zero cost
+- Upgrade path when you need more
+
+**If you need more pages or design control: Webflow**
+- Better visual editor
+- More template options
+- Still free to start
+
+**If you have technical skills: GitHub Pages**
+- Most control
+- Zero constraints
+- Best long-term foundation
+
+Avoid WordPress.com free plan unless you immediately upgrade to a paid tier.

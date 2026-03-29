@@ -1,0 +1,94 @@
+FREE AI IMAGE GENERATION TOOLS COMPARISON
+Stand: Maerz 2026
+
+================================================================================
+1. BING IMAGE CREATOR
+================================================================================
+Modelle:     DALL-E 3, GPT-4o, MAI-Image-1
+Qualitaet:   DALL-E 3: gut fuer schnelle, stilisierte Kunst
+             GPT-4o: konsistente Zeichenstile und Charaktere
+             MAI-Image-1: grosses Licht, Texturen, Details
+Aufloesung:  1024x1024 (1:1), 1792x1024 (16:9), 1024x1792 (9:16), etc.
+
+Limits (Free):
+- 15 "Fast Creations" pro Tag (schnelle Generierung)
+- 200 Prompts pro 24 Stunden
+- Nach Verbrauch der Fast Creations: kostenlose Standard-Generierung (langsamer)
+- Microsoft Rewards Points koennen fuer schnellere Generierung eingeloest werden
+
+Registrierung: Microsoft-Konto erforderlich
+
+Commercial Use: Ja, nach Terms of Service
+
+================================================================================
+2. LEONARDO.AI FREE TIER
+================================================================================
+Modelle:     Eigene Modelle (Phoenix, Lucid Realism, etc.) + Third-Party
+Qualitaet:   Gute Auswahl an spezialisierten Modellen
+             Various Styles moeglich (Realismus, Anime, Kunst, etc.)
+
+Limits (Free):
+- 150 Tokens pro Tag (werden taeglich zurueckgesetzt)
+- Oeffentliche Generierungen nur
+- 1 persoenliche Sammlung
+- Basis-Qualitaetseinstellungen
+- begrenzte Presets
+
+Token-Verbrauch: Variiert je nach Modell und Komplexitaet
+
+Registrierung: Leonardo.Ai Konto erforderlich
+
+Commercial Use: Non-exclusive, royalty-free license fuer kommerzielle Nutzung
+(Hinweis: Leonardo behalt Rechte an Free-Tier-Bildern)
+
+================================================================================
+3. PLAYGROUND AI FREE
+================================================================================
+Modelle:     GPT-4o, Nano Banana, Seedream
+Qualitaet:   Gute Qualitaet, besonders fuer Bearbeitungen
+
+Limits (Free):
+- 10 Bilder alle 3 Stunden (rolling window)
+- 3 monatliche Edits (GPT-4o, Nano Banana, Seedream)
+- Langsamere Generierung zu Spitzenzeiten
+- Kein kommerzieller Einsatz
+- 10 Downloads pro Tag
+
+Registrierung: Playground-Konto erforderlich
+
+Commercial Use: NEIN (nur Private/Nicht-kommerzielle Nutzung)
+
+================================================================================
+4. CANVA AI (Free Tier)
+================================================================================
+Modelle:     Canva AI Image Generator (Text-to-Image)
+Qualitaet:   Gut fuer einfache, Social-Media-taugliche Bilder
+             Eingeschraenkte Stilkontrolle
+
+Limits (Free):
+- Eingeschraenkte Anzahl AI-Generierungen (genaue Zahl variiert)
+- Wasserzeichen auf manchen Exporten
+- AI-Features teilweise hinter Pro-Paywall
+
+Registrierung: Canva-Konto erforderlich
+
+Commercial Use: Eingeschraenkt auf Free-Tier, Pro fuer volle kommerzielle Nutzung
+
+================================================================================
+ZUSAMMENFASSUNG
+================================================================================
+
+| Tool                | Taegl. Limit        | Commercial | Qualitaet    | Modelle              |
+|---------------------|---------------------|------------|--------------|----------------------|
+| Bing Image Creator  | 15 fast + 200 proms | Ja         | Sehr gut     | DALL-E 3, GPT-4o     |
+| Leonardo.ai Free    | 150 tokens/tag      | Ja*        | Gut          | Eigene + Third-Party |
+| Playground AI Free | 10/3 Stunden        | Nein       | Gut          | GPT-4o, Nano Banana  |
+| Canva AI Free       | Begrenzt            | Eingeschr. | Befriedigend | Canva Proprietaer    |
+
+*Leonardo: Non-exclusive royalty-free license
+
+EMPFEHLUNG:
+- Beste Qualitaet overall: Bing Image Creator (DALL-E 3)
+- Meiste Vielfalt: Leonardo.ai (viele spezialisierte Modelle)
+-Fuer kommerzielle Nutzung: Bing Image Creator oder Leonardo.ai
+- Schnelltests/Spielereien: Playground AI (wenn nicht kommerziell)

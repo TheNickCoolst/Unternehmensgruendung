@@ -1,0 +1,53 @@
+STEUER-TOOLS FÜR DEUTSCHE STARTUPS
+===============================
+Stand: März 2026
+
+1. ELSTER (www.elster.de)
+-------------------------
+- Kosten: KOSTENLOS (offizielle Software des Finanzamts)
+- Automatische Steuererklärung: BEDINGT
+  - Papierkram digitalisieren: Nein (muss manuell eingegeben werden)
+  - Anbindung ans Finanzamt: Ja (offizielle Schnittstelle)
+  - Geeignet für Startups: Ja, kostenlose Basislösung
+  - Nachteil: Kein komfortables Frage-Antwort-Verfahren, keine automatische Erkennung von Sparpotential
+
+2. Taxfix (www.taxfix.de)
+-------------------------
+- Kosten: Ab €39,99 (Selbstmachen) / €99,99+ (Experten-Service)
+- Automatische Steuererklärung: TEILWEISE
+  - Frage-Antwort-Verfahren per App/Browser
+  - ELSTER-Schnittstelle für direkte Übermittlung
+  - Lohnsteuerbescheinigung wird automatisch vom Finanzamt abgerufen
+  - Für Selbständige: Unterstützt Kleinunternehmer-Regelung
+  - Umsatzsteuervoranmeldung möglich
+  - Durchschnittliche Erstattung: €1.172
+  - Geeignet für Startups: Ja, besonders für einfache Steuerverhältnisse
+
+3. Wundertax (www.wundertax.de)
+------------------------------
+- Kosten: Nicht explizit genannt (vermutlich ähnlich wie Taxfix)
+- Automatische Steuererklärung: TEILWEISE
+  - "Steuererklärung online in 17 min erstellen"
+  - Ausfüllhilfen & Plausibilitätsprüfung
+  - Für Selbständige verfügbar
+  - Geeignet für Startups: Ja
+
+4. FastBill (www.fastbill.com)
+------------------------------
+- Kosten: 14 Tage kostenlos testen, dann kostenpflichtig
+- Automatische Steuererklärung: NEIN
+  - KEIN Steuererklärungs-Tool, sondern BUCHHALTUNGS-SOFTWARE
+  - Funktionen: Rechnungen erstellen, Belege digitalisieren, Buchhaltung
+  - Automatische Belegerfassung und Kategorisierung
+  - Vorbereitung für Steuerberater (DATEV-Schnittstelle)
+  - Für Startups: Nützlich für laufende Buchhaltung, NICHT für Steuererklärung
+
+FAZIT FÜR STARTUPS:
+------------------
+- ELSTER: Kostenlose Basislösung für Steuererklärung
+- Taxfix: Beste Wahl für automatisierte, benutzerfreundliche Steuererklärung
+- Wundertax: Alternative mit ähnlichem Funktionsumfang
+- FastBill: Für laufende Buchhaltung nutzen, nicht für Steuererklärung
+
+AUTOMATISCH = Taxfix & Wundertax bieten Frage-Antwort-Verfahren mit automatischer
+Übermittlung ans Finanzamt. ELSTER ist kostenlos aber weniger komfortabel.

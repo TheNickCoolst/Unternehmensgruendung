@@ -1,0 +1,92 @@
+# Free CRM Tools Comparison
+
+## 1. HubSpot Free CRM
+
+**Contact Limit:** 1,000 contacts  
+**User Limit:** 2 users  
+**Duration:** Permanent free tier (no expiration)  
+**Price:** $0
+
+**Key Features:**
+- Contact & deal management
+- Pipeline visualization
+- Email tracking & templates
+- Meeting scheduler
+- Live chat & chatbot builder
+- Reporting dashboard
+- Breeze AI Assistant (Beta)
+- 2,000+ integrations
+- Mobile app
+- No credit card required
+
+---
+
+## 2. Zoho CRM Free Tier
+
+**Contact Limit:** Not explicitly stated (reasonable limits apply)  
+**User Limit:** 3 users  
+**Duration:** Permanent free tier  
+**Price:** $0
+
+**Key Features:**
+- Lead management
+- Documents module
+- Mobile apps
+- Basic CRM functionality
+- 900+ marketplace extensions
+- Note: Limited compared to paid tiers
+
+---
+
+## 3. Pipedrive Trial
+
+**Contact Limit:** No limit during trial  
+**User Limit:** Full access for all users  
+**Duration:** 14-day free trial  
+**Price:** Trial only (no permanent free tier)
+
+**Key Features:**
+- Full CRM functionality during trial
+- Pipeline management
+- Sales automation
+- AI-powered features
+- 500+ integrations
+- No credit card required for trial
+
+**Note:** Pipedrive does NOT have a permanent free tier. After the 14-day trial, a paid subscription is required.
+
+---
+
+## 4. Notion (as CRM)
+
+**Contact Limit:** Unlimited (within workspace limits)  
+**User Limit:** Varies by plan  
+**Duration:** Free tier available  
+**Price:** Free - $16/user/month
+
+**Key Features:**
+- Database-based CRM functionality
+- Highly customizable
+- Flexible views (table, board, calendar)
+- Not a dedicated CRM - more of a workspace tool
+- Templates available for CRM use
+
+**Note:** Notion is NOT a dedicated CRM. It can be configured as a lightweight CRM using its database features, but lacks native CRM functionalities like email tracking, automated workflows, and sales forecasting.
+
+---
+
+## Summary Comparison
+
+| Tool | Contact Limit | Users | Duration | Best For |
+|------|---------------|-------|----------|----------|
+| HubSpot | 1,000 | 2 | Permanent | Full-featured free CRM |
+| Zoho | Reasonable | 3 | Permanent | Basic CRM needs |
+| Pipedrive | Unlimited | Unlimited | 14 days only | Sales-focused (paid required) |
+| Notion | Unlimited | Varies | Permanent | Custom lightweight CRM |
+
+## Recommendations
+
+1. **Best permanent free CRM:** HubSpot Free CRM (most features, no expiration)
+2. **For basic needs:** Zoho CRM Free (3 users, essential features)
+3. **For sales pipeline:** Pipedrive trial (best trial experience, but requires paid plan after)
+4. **For custom solution:** Notion (flexible but not a real CRM)

@@ -1,0 +1,142 @@
+FREE ANALYTICS COMPARISON
+=========================
+Sources: Plausible.io, usefathom.com, PrivacyGuides.org, web research
+
+------------------------------------------------------------------------------
+1. GOOGLE ANALYTICS 4 (GA4) - Free
+------------------------------------------------------------------------------
+
+TRACKING LIMITS:
+- Free tier: Unlimited pageviews (no hard limit)
+- Data retention: Max 14 months (free tier)
+- Properties: Up to 100 properties per account
+- Events: Unlimited custom events
+
+PRIVACY COMPLIANCE:
+- Cookies: Uses cookies (requires consent banner in EU)
+- Personal data: Collects IP, user IDs, cross-site tracking
+- GDPR: NON-COMPLIANT - Multiple European DPAs (Austria, France, Italy,
+  Denmark, Finland, Norway, Sweden) ruled GA4 illegal due to EEA-US data
+  transfers (Schrems II / GDPR Article 46)
+- CCPA: Requires opt-out mechanisms
+- Data ownership: Google owns the data, can use for ads
+
+PRACTICAL ISSUES:
+- Requires cookie consent banners in EU
+- Complex setup, requires training
+- Script 75x larger than privacy alternatives
+- ~25-60% of traffic blocked by adblockers/browsers
+- GA4 fails to capture ~55.6% of traffic when consent banners displayed
+
+------------------------------------------------------------------------------
+2. PLAUSIBLE ANALYTICS
+------------------------------------------------------------------------------
+
+TRACKING LIMITS:
+- Free trial: 30 days, no credit card required
+- Self-hosted: FREE and unlimited (AGPLv3 open source)
+- Paid cloud tiers:
+  * Starter: $9/mo ($108/yr) - 10k pageviews/mo, 1 site, 3yr retention
+  * Growth:  $14/mo ($168/yr) - 10k pageviews/mo, 3 sites, 3 members
+  * Business: $19/mo ($228/yr) - 10k pageviews/mo, 10 sites, 5yr retention
+  * Enterprise: Custom pricing - unlimited pageviews
+
+PRIVACY COMPLIANCE:
+- Cookies: NONE (no cookie banner required)
+- Personal data: No PII collected, anonymous tracking only
+- GDPR: COMPLIANT - Data stays in EU (European-owned infrastructure)
+- CCPA: COMPLIANT - No personal data collected
+- PECR: COMPLIANT
+- Data location: EU only (Germany/Netherlands)
+- Data ownership: Customer owns 100% of data
+
+FEATURES:
+- Open source (AGPLv3)
+- Self-hostable (free)
+- Built-in bot filtering (excludes ~32K data center IP ranges)
+- Script 75x smaller than GA4
+- Public roadmap, community-driven
+- Google Analytics import tool
+
+------------------------------------------------------------------------------
+3. FATHOM ANALYTICS
+------------------------------------------------------------------------------
+
+TRACKING LIMITS:
+- Free trial: 30 days
+- Free tier: NONE - Paid only
+- Paid plans (monthly/yearly):
+  * 100k pageviews:  $15/mo  ($150/yr)
+  * 200k pageviews:  $25/mo  ($250/yr)
+  * 500k pageviews:  $45/mo  ($450/yr)
+  * 1M pageviews:   $60/mo  ($600/yr)
+  * 2M pageviews:   $100/mo ($1000/yr)
+  * 5M pageviews:   $140/mo ($1400/yr)
+  * 10M pageviews:  $200/mo ($2000/yr)
+- Up to 50 sites per account included
+
+PRIVACY COMPLIANCE:
+- Cookies: NONE (no cookie banner required)
+- Personal data: No PII collected, hashed/salted anonymization
+- GDPR: COMPLIANT - EU isolation option, privacy-first by design
+- CCPA: COMPLIANT
+- ePrivacy/PECR: COMPLIANT
+- Data location: EU processing for EU visitors, global CDN
+- Data ownership: Customer owns 100% (Fathom sells software, NOT data)
+
+FEATURES:
+- NOT open source (closed source)
+- NOT self-hostable
+- Built-in bot filtering
+- Script lightweight
+- Forever data retention
+- Unlimited data exports
+- 100% independent, no VC funding
+
+------------------------------------------------------------------------------
+4. PRIVACYGUIDES (formerly PrivacyDocs) RECOMMENDATION
+------------------------------------------------------------------------------
+
+PrivacyGuides.org is a non-profit privacy advocacy organization. They do NOT
+have a dedicated "analytics" recommendation page in their tools section as of
+March 2026.
+
+However, they have published articles and comparisons where they recognize
+Plausible Analytics as a recommended Google Analytics alternative due to:
+- Open source code
+- No cookies required
+- GDPR compliance
+- EU data hosting
+- Self-hostable option
+
+PrivacyGuides does NOT recommend Google Analytics due to:
+- Data collection practices
+- GDPR non-compliance (EU-US data transfers)
+- Cookie requirements
+
+------------------------------------------------------------------------------
+SUMMARY TABLE
+------------------------------------------------------------------------------
+
+| Tool        | Free Option | Privacy | GDPR   | Self-Host | Open Source |
+|-------------|-------------|---------|--------|-----------|-------------|
+| GA4         | Unlimited   | Poor    | NO     | No        | No          |
+| Plausible   | Self-hosted | Excellent| YES   | YES       | YES         |
+| Fathom      | None        | Excellent| YES   | No        | No          |
+| PrivacyGuides recommends Plausible over GA4 for privacy compliance         |
+
+------------------------------------------------------------------------------
+LEGAL NOTES
+------------------------------------------------------------------------------
+
+1. EU-US Data Transfers: Since "Schrems II" (2020), transferring EU personal
+   data to US companies requires additional safeguards. GA4 has been ruled
+   illegal by multiple European DPAs for this reason.
+
+2. Cookie Law: Both Plausible and Fathom do NOT use cookies, eliminating
+   the need for consent banners under ePrivacy Directive/GDPR.
+
+3. Data Minimization: Plausible and Fathom follow GDPR's principle of data
+   minimization by only collecting aggregate, anonymous metrics.
+
+------------------------------------------------------------------------------

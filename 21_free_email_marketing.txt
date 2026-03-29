@@ -1,0 +1,39 @@
+Free Email Marketing Services Comparison
+========================================
+
+1. Mailchimp Free
+-----------------
+- Subscribers: Up to 250 contacts
+- Emails: Max 500/month or 250/day
+- Price: Free forever
+
+2. ConvertKit (now Kit) - Newsletter Plan
+-----------------------------------------
+- Subscribers: Up to 10,000 subscribers
+- Emails: Unlimited broadcasts
+- Price: Free forever
+- Note: 1 basic Visual Automation, unlimited landing pages & forms
+
+3. Sendinblue (now Brevo)
+-------------------------
+- Subscribers: Unlimited
+- Emails: 300/day (~9,000/month)
+- Price: Free forever
+- Note: Rebranded to Brevo, but same service
+
+4. Brevo Free
+-------------
+- Subscribers: Unlimited
+- Emails: 300/day (~9,000/month)
+- Price: Free forever
+- Note: Formerly Sendinblue
+
+Summary Table
+-------------
+Service         | Subscribers | Emails/Month | Price
+----------------|-------------|--------------|-------
+Mailchimp Free  | 250         | 500          | Free
+Kit Free        | 10,000      | Unlimited    | Free
+Sendinblue/Brevo| Unlimited   | ~9,000       | Free
+
+Best for: Kit (ConvertKit) has the highest subscriber limit with unlimited emails.

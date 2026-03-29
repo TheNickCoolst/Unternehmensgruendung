@@ -1,0 +1,110 @@
+EU-FÖRDERUNG FÜR DEUTSCHE STARTUPS: GRANT vs. LOAN
+Stand: März 2026
+================================================================================
+
+1. EUROPEAN INNOVATION COUNCIL (EIC) - Unter Horizon Europe
+--------------------------------------------------------------------------------
+   Website: https://ec.europa.eu/info/research-and-innovation/funding/funding-opportunities/eic_en
+   
+   Der EIC ist Teil von Horizon Europe (Budget: €95,5 Mrd., 2021-2027) und bietet:
+   
+   a) EIC PATHFINDER
+      - Förderung: Grants bis €3-4 Mio.
+      - Zielgruppe: Wissenschaftler, Start-ups, hochtechnologische SMEs
+      - Verwendungszweck: Frühe Forschungsphase, Proof of Concept
+      - TYP: KOSTENLOSER ZUSCHUSS (Grant) - nicht zurückzahlen
+
+   b) EIC TRANSITION
+      - Förderung: Grants bis €2,5 Mio.
+      - Zielgruppe: Aus Pathfinder hervorgegangene Technologien
+      - Verwendungszweck: Technologievalidierung, Business Case Entwicklung
+      - TYP: KOSTENLOSER ZUSCHUSS (Grant) - nicht zurückzahlen
+
+   c) EIC ACCELERATOR
+      - Förderung: Zwei Komponenten:
+        * Grant bis €2,5 Mio. (für TRL 5-8, Innovationsentwicklung)
+        * Equity-Investment bis €15 Mio. (via EIC Fund, für TRL 9+)
+      - Zielgruppe: Start-ups, SMEs, teils Mid-Caps (bis 500 Mitarbeiter)
+      - TYP: GEMISCHT - Grant ist kostenlos, Equity ist NICHT kostenlos
+      
+   d) EIC FUND
+      - Förderung: Equity/Quasi-Equity von €0,5 Mio. bis €15 Mio.
+      - Verwendungszweck: Direkte Beteiligungen an EIC-Accelerator-Unternehmen
+      - TYP: KEIN GRANT - es handelt sich um Eigenkapitalbeteiligung
+
+   FAZIT EIC: Nur Pathfinder, Transition und die Grant-Komponente des 
+   Accelerators sind KOSTENLOSE ZUSCHÜSSE. Der EIC Fund ist Eigenkapital.
+
+
+2. HORIZON EUROPE
+--------------------------------------------------------------------------------
+   Website: https://ec.europa.eu/info/funding-tenders/hermes_en
+   
+   Das Hauptförderprogramm der EU für Forschung und Innovation (2021-2027):
+   
+   - Budget: €95,5 Mrd.
+   - Deutschland: Vollmitglied (alle 27 EU-Staaten sind teilnahmeberechtigt)
+   
+   Förderarten (alle Grants, NICHT zurückzahlen):
+   - Research and Innovation Action (RIA): Grants für neue Forschung
+   - Innovation Action (IA): Grants näher am Markt
+   - Coordination and Support Action (CSA): Grants für Koordination
+   - Programme Co-fund Action (COFUND): Mehrjährige Co-Finanzierung
+   
+   Für Start-ups relevante Programme:
+   - European Research Council (ERC): Grants für Pionierforschung
+   - Marie Sklodowska-Curie Actions: Forschungsstipendien
+   - KMU-Instrument: Innovationsförderung für SMEs
+   
+   TYP: KOSTENLOSE ZUSCHÜSSE (Grants) - nicht zurückzahlen
+
+
+3. INVESTEU
+--------------------------------------------------------------------------------
+   Website: https://investeu.europa.eu
+   
+   InvestEU ist der Nachfolger des "Juncker-Plans" (EFSI):
+   
+   - Verwendungszweck: Mobilisierung privater Finanzierungen für strategische
+     Investitionen
+   - Budget: €16 Mrd. Garantien aus EU-Haushalt + €5 Mrd. von EIB
+   - Förderinstrument: Garantien, Darlehen, Eigenkapital
+   - Zielgruppe: Projekte mit erhöhtem Risiko, Infrastruktur, Innovation
+   
+   TYP: KEIN GRANT - es handelt sich um Investitionsgarantien, 
+   Darlehen und Eigenkapitalbeteiligungen. NICHT kostenlos.
+
+
+================================================================================
+ZUSAMMENFASSUNG: WAS IST WIRKLICH KOSTENLOS (GRANT, KEIN LOAN)?
+================================================================================
+
+KOSTENLOSE GRANTS (nicht zurückzahlen):
+----------------------------------------
+✓ EIC Pathfinder          - bis €3-4 Mio. Grant
+✓ EIC Transition          - bis €2,5 Mio. Grant  
+✓ EIC Accelerator (Grant) - bis €2,5 Mio. Grant
+✓ Horizon Europe (RIA/IA) - verschiedene Beträge, Grant
+✓ European Research Council (ERC) - Grant
+
+NICHT KOSTENLOS (Darlehen, Eigenkapital, Garantien):
+-----------------------------------------------------
+✗ EIC Accelerator (Equity) - bis €15 Mio. via EIC Fund
+✗ EIC Fund                - Eigenkapitalbeteiligung
+✗ InvestEU                - Garantien, Darlehen, Eigenkapital
+
+================================================================================
+EMPFEHLUNG FÜR DEUTSCHE STARTUPS
+================================================================================
+
+Für kostenlose Förderung (Grants):
+1. EIC Pathfinder/Transition bewerben (frühe Phase)
+2. EIC Accelerator Grant-Komponente (bis €2,5 Mio.)
+3. Horizon Europe RIA/IA für Forschungsprojekte
+4. ERC Starting/Consolidator Grants für Grundlagenforschung
+
+WICHTIG: Bei EIC Accelerator细细 zwischen Grant (kostenlos) und 
+Equity (nicht kostenlos, verlustbehaftet) unterscheiden!
+
+Quellen: Wikipedia (European Innovation Council, Horizon Europe, InvestEU),
+EC Press Corner, EIC offizielle Website

@@ -1,0 +1,182 @@
+FINANCIAL PLANNING TOOLS, ACCOUNTING SOFTWARE & BANKING SERVICES FOR GERMAN STARTUPS
+================================================================================
+Research Date: March 2026
+Sources: Official pricing pages (Qonto, Lexoffice, Holvi)
+
+================================================================================
+1. QONTO - Business Banking & Financial Management
+================================================================================
+
+DESCRIPTION:
+Qonto is a payment institution (not a bank) offering business accounts for 
+German companies. It provides all-in-one banking, invoicing, and accounting 
+solutions for freelancers, micro-businesses, and SMEs.
+
+PRICING PLANS (per month, excl. VAT):
+--------------------------------------
+| Plan     | Price    | Key Features                                    |
+|----------|----------|-------------------------------------------------|
+| Basic    | €9       | 1 account, 30 SEPA transfers, 2 virtual cards   |
+| Smart    | €19      | 1 account + 1 sub-account, 100 SEPA transfers  |
+| Premium  | €39      | 1 account + 4 sub-accounts, 200 transfers      |
+
+ADD-ON SERVICES:
+- Cash Flow Management Plus: €29/month
+- Accounts Payable Plus: €35/month
+- Physical Cards: One Card (included), Plus Card (+€8/mo), X Card (+€20/mo)
+- Additional admin access: €10/month per user
+- Accountant access: Free (unlimited)
+
+KEY FEATURES:
+- Local German IBAN
+- Instant SEPA transfers
+- Physical & virtual Mastercard business cards
+- Customer & supplier invoicing
+- Expense management with receipt scanning
+- Accounting bookkeeping tools
+- Multi-currency support (29 currencies)
+- Electronic invoicing (EN 16931 compliant)
+- API integrations (2,000+)
+- Cash flow charts & VAT estimation
+- 4% AER remuneration (Smart/Premium, first 2 months)
+- 7-day customer support
+
+BEST FOR: Startups needing comprehensive business banking with built-in 
+accounting and invoicing tools.
+
+================================================================================
+2. LEXOFFICE - Accounting & Bookkeeping Software
+================================================================================
+
+DESCRIPTION:
+Lexware Office is a cloud-based accounting software designed for German 
+small businesses and startups. It offers comprehensive bookkeeping, 
+invoicing, and tax preparation features with optional payroll module.
+
+PRICING PLANS (per month, excl. VAT, with 50% discount for 3 months):
+---------------------------------------------------------------------
+| Plan | Regular Price | Discounted Price | Key Features                           |
+|------|---------------|------------------|----------------------------------------|
+| S    | €11.90        | €5.95            | Document capture, receipt archive       |
+| M    | €12.90        | €6.45            | + Invoicing, quotes, product catalog    |
+| L    | €21.90        | €10.95           | + Full accounting, VAT, EÜR, GuV       |
+| XL   | €32.90        | €16.45           | + EU invoices, API, serienrechnungen   |
+
+PAYROLL MODULE (optional add-on):
+- Up to 2 employees: €6.45/month
+- Up to 5 employees: €12.90/month
+- And so on (varies by employee count)
+
+KEY FEATURES:
+- E-invoicing (XRechnung, ZUGFeRD) - mandatory from Jan 2025
+- Belegscanner (mobile receipt scanning via app)
+- Automatic VAT estimation
+- GoBD-compliant long-term document archive
+- Online invoicing & quotes
+- Electronic cash register
+- Financial planning & prognosis
+- DATEV export (digital bookkeeping interface)
+- Accountant access (free, 50,000+ tax advisors use it)
+- 150+ integrations (online shops, time tracking, travel expenses)
+- Mobile apps (iOS & Android)
+- 30-day free trial (full XL features)
+
+BEST FOR: Startups needing dedicated accounting software with German tax 
+compliance and DATEV connectivity.
+
+================================================================================
+3. HOLVI - Business Banking with Built-in Tools
+================================================================================
+
+DESCRIPTION:
+Holvi is a Finnish-German fintech offering business accounts with integrated 
+accounting and invoicing. Available for freelancers, sole traders, and GmbHs/UGs.
+
+PRICING PLANS (per month, incl. VAT discount for annual commitment):
+-------------------------------------------------------------------
+| Plan    | Monthly | Annual Equivalent | Key Features                       |
+|---------|---------|-------------------|------------------------------------|
+| Flex    | €0      | N/A               | Pay-per-transaction (€0.25/SEPA)   |
+| Lite    | €9      | €4.50             | 2 IBANs, 100 SEPA transfers        |
+| Pro     | €15     | €9.00             | 5 IBANs, unlimited SEPA, invoicing |
+| Business| €69     | €59.00            | 15 IBANs, 5+20 cards, full features|
+
+KEY FEATURES:
+- German IBANs (multiple per account)
+- Mastercard business cards (virtual + physical)
+- Business credit card (up to €50,000 limit, 0% interest)
+- SEPA transfers & instant payments
+- SWIFT international transfers (18 currencies)
+- E-invoicing (XRechnung/ZUGFeRD)
+- DATEV export via EBICS (€3/month)
+- Lexoffice integration
+- Receipt scanning via mobile app
+- Cash flow overview
+- VAT preview in real-time
+- Company formation services (GmbH/UG from €99)
+- Investments (up to 4% p.a. for GmbHs/UGs)
+- Apple Pay & Google Pay
+
+TRANSACTION FEES:
+- SEPA transfers: Free (Pro/Business), €0.25 (Lite), €0.25 (Flex)
+- Foreign currency card payments: 1-2.5%
+- Cash withdrawals: 2-2.5%
+
+BEST FOR: Startups wanting combined banking + accounting with European 
+coverage and flexible pricing tiers.
+
+================================================================================
+4. COMPARISON SUMMARY
+================================================================================
+
+| Feature                  | Qonto          | Lexoffice         | Holvi              |
+|--------------------------|----------------|-------------------|--------------------|
+| Type                     | Banking+Tools  | Accounting Only   | Banking+Accounting |
+| Starting Price           | €9/mo          | €5.95/mo          | €0/mo (Flex)       |
+| German IBAN              | Yes            | No (links banks)  | Yes                |
+| Physical Cards           | Yes            | No                | Yes                |
+| E-Invoicing              | Yes            | Yes               | Yes                |
+| Receipt Scanning          | Yes            | Yes               | Yes                |
+| DATEV Export             | Via integra.   | Native            | Yes (€3/mo)        |
+| VAT Management           | Yes            | Yes               | Yes                |
+| Multi-IBAN               | Sub-accounts   | N/A               | Yes                |
+| Payroll Module           | No             | Yes (add-on)      | No                 |
+| API Access               | Yes            | Yes (XL)          | Limited            |
+| Free Trial               | 1 month        | 30 days           | Yes                |
+| Min. Commitment          | None           | Monthly           | Annual (discount)   |
+
+================================================================================
+5. RECOMMENDATIONS BY STARTUP STAGE
+================================================================================
+
+FREELANCER/SOLE TRADER:
+- Lexoffice S/M for accounting + any separate bank
+- Holvi Flex (free) + Lexoffice S for budget option
+- Qonto Basic if you want combined banking+accounting
+
+SMALL STARTUP (GmbH/UG):
+- Qonto Smart (€19/mo) - best value banking+tools
+- Holvi Pro (€9/mo annual) - competitive pricing
+- Lexoffice L + separate business bank account
+
+SCALING startup (10-50 employees):
+- Qonto Premium (€39/mo) - team features
+- Holvi Business (€59/mo) - multiple IBANs/cards
+- Lexoffice XL + payroll module + DATEV
+
+ACCOUNTING-FIRST APPROACH:
+- Lexoffice is the leader in German accounting software
+- Best DATEV integration for tax advisor collaboration
+- Consider Lexoffice + Holvi/Qonto for banking
+
+================================================================================
+NOTE ON FINOM:
+Finom (finom.com) was unavailable during this research. Previously known as a 
+European business banking alternative, please check their website directly 
+for current offerings and pricing.
+
+================================================================================
+DISCLAIMER:
+Pricing and features are subject to change. Always verify current pricing 
+on the official provider websites before making purchasing decisions.
+================================================================================

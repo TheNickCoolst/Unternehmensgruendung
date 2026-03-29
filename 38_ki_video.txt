@@ -1,0 +1,71 @@
+FREE AI VIDEO TOOLS COMPARISON
+==============================
+Stand: Maerz 2026
+
+1. RUNWAY (runwayml.com)
+------------------------
+Free Tier:
+- 125 credits (ONE TIME, not monthly)
+- Gen-4 Turbo for Image-to-Video only
+- 3 video editor projects
+- 5GB asset storage
+- NO Gen-4 Video (text-to-video)
+- Watermark: ja (vermutlich)
+
+Kostenpflichtig ab: $12/Monat (Standard)
+
+Qualitat: Top-Tier, gilt als einer der besten AI-Video-Generatoren
+
+
+2. PIKA (pika.art)
+------------------
+Free Tier:
+- 80 video credits/MONAT
+- Pika 2.5 (480p only - niedrigste Qualitat)
+- Pikascenes, Pikadditions, Pikaswaps, Pikatwists, Pikaffects
+- Image-to-Video nur
+- Download ohne Wasserzeichen
+- Commercial use erlaubt
+
+Kostenpflichtig ab: $8/Monat (Standard)
+
+Qualitat: Gut, aber auf 480p beschraenkt im Free Tier
+
+
+3. INVIDEO (invideo.io)
+-----------------------
+Free Tier:
+- 2 Video-Minuten pro WOCHE
+- 1 AI-Credit pro Woche
+- 1 Express Avatar
+- 4 Exports pro Woche
+- Wasserzeichen: JA
+- KEIN Zugang zu generativen AI-Features (nur Stock-Material)
+
+Kostenpflichtig ab: $0 (Free) mit Einschraenkungen
+
+Qualitat: Basis-Editor gut, aber Free-Tier sehr limitiert
+
+
+4. CANVA (canva.com)
+--------------------
+Free Tier:
+- Videos erstellen moeglich
+- Beschraenkung auf bestimmte Vorlagen
+- Magische AI-Features limitiert
+- Storage limitiert
+- Keine klaren Credit-Angaben gefunden
+
+Kostenpflichtig ab: $12.99/Monat (Pro)
+
+Qualitat: Gut fuer schnelle Social-Media-Videos, weniger fuer AI-Generierung
+
+
+ZUSAMMENFASSUNG
+===============
+Best for AI Video Generation: Runway (trotz einmaliger Credits)
+Best for Monthly Credits: Pika (80 monatlich vs Runway's einmalig)
+Best for Templates/Stock: Canva, InVideo
+Best Quality Output: Runway
+
+WICHTIG: Alle Free Tiers haben deutliche Einschraenkungen bei AI-Features

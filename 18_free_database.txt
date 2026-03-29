@@ -1,0 +1,53 @@
+# Free Database Hosting Comparison
+
+## Supabase Free Tier
+- **Database:** PostgreSQL
+- **Storage:** 500 MB
+- **Connections:** Connection pooling available (not explicitly limited)
+- **Features:** Auto-generated APIs, Auth (50K MAUs), Edge Functions, Realtime, Storage (1 GB)
+- **Pricing:** Free tier available, no credit card required
+
+## Firebase Spark Plan (Free)
+- **Database:** Firestore (NoSQL document database)
+- **Storage:** 1 GiB (Firestore), 1 GB (Realtime Database)
+- **Connections:** 100 simultaneous connections (Realtime Database)
+- **Features:** 
+  - Firestore: 50K reads/day, 20K writes/day, 20K deletes/day
+  - Realtime Database: 10 GB/month download
+  - Authentication: 50K monthly active users
+  - Cloud Storage: 5 GB
+- **Pricing:** Free tier, no credit card required
+
+## PlanetScale
+- **Database:** MySQL (Vitess) / PostgreSQL (newer)
+- **Storage:** No free tier available
+- **Connections:** Starts at $5/month (single node)
+- **Features:** Horizontal sharding, branching workflow, deploy requests
+- **Pricing:** NO FREE TIER - Paid plans start at $5/month
+
+## MongoDB Atlas Free Tier
+- **Database:** MongoDB (NoSQL document database)
+- **Storage:** 512 MB
+- **Connections:** Shared connections (limited)
+- **Features:** 
+  - Vector search
+  - Full-text search
+  - 125+ regions worldwide
+  - Free clusters for experimentation
+- **Pricing:** Free tier available (512 MB)
+
+## Summary Comparison
+
+| Provider | Storage | Connections | Key Feature | Free? |
+|----------|---------|-------------|-------------|-------|
+| Supabase | 500 MB | Pooled | Auto APIs, Auth, Edge Functions | Yes |
+| Firebase | 1 GiB | 100 (Realtime) | Full ecosystem, Auth included | Yes |
+| PlanetScale | None | None | Horizontal sharding | NO - Paid |
+| MongoDB Atlas | 512 MB | Shared | Vector search, global regions | Yes |
+
+## Recommendations
+
+1. **For startups/prototyping:** Supabase - best all-in-one free tier with PostgreSQL, auth, and edge functions
+2. **For mobile apps:** Firebase - excellent integration with mobile SDKs and authentication
+3. **For document-based data:** MongoDB Atlas - good free tier with vector search capability
+4. **Avoid for free:** PlanetScale - no free tier, minimum $5/month

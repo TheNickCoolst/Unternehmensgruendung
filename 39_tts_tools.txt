@@ -1,0 +1,64 @@
+# Free Text-to-Speech Tools Comparison
+
+## 1. ElevenLabs Free Tier
+- **Limit**: 10,000 credits/month (~10k characters depending on model)
+- **Quality**: 128 kbps, 44.1kHz
+- **Projects**: 3 Projects in Studio
+- **Commercial Use**: NOT allowed on free tier
+- **Voice Cloning**: Requires paid plans
+- **Languages**: Multiple (Multilingual v2/v3)
+- **Notes**: Credits roll over up to 2 months with paid subscription
+
+## 2. Google Cloud TTS Free Tier
+- **Limit**: 4 million characters/month (Standard/WaveNet voices)
+- **Quality**: Up to 44.1kHz depending on voice type
+- **Commercial Use**: Yes, with billing enabled
+- **Voice Types**:
+  - Standard: $4/M chars after free tier
+  - WaveNet: $4/M chars after free tier
+  - Neural2: $16/M chars after free tier
+  - Chirp 3 HD: $30/M chars
+- **Languages**: 220+ voices, 40+ languages
+- **Notes**: Very generous free tier, billing required
+
+## 3. Amazon Polly Free Tier
+- **Limit**: 
+  - Standard: 5 million chars/month for 12 months
+  - Neural: 1 million chars/month for 12 months
+  - Long-Form: 500k chars/month for 12 months
+  - Generative: 100k chars/month for 12 months
+- **Quality**: Up to 24kHz (Neural), higher for Long-Form/Generative
+- **Commercial Use**: Yes (with AWS account)
+- **Pricing After Free**:
+  - Standard: $4/M chars
+  - Neural: $16/M chars
+  - Long-Form: $100/M chars
+  - Generative: $30/M chars
+- **Languages**: Multiple languages and voices
+- **Notes**: 12-month free tier period for new AWS customers
+
+## 4. Coqui AI (TTS) - Open Source
+- **Limit**: None (runs locally on your hardware)
+- **Quality**: Depends on your GPU (GPU recommended)
+- **Commercial Use**: MPL-2.0 license (allows commercial use)
+- **Voice Cloning**: Yes, including voice conversion
+- **Languages**: 1100+ languages supported
+- **Installation**: pip install TTS or Docker
+- **Notes**: Self-hosted, no API calls needed, requires local compute
+
+## Summary Comparison
+
+| Service | Free Limit | Commercial | Best For |
+|---------|------------|------------|----------|
+| ElevenLabs | 10k chars/mo | No (free tier) | Quick demos, voice experiments |
+| Google TTS | 4M chars/mo | Yes | High volume, production use |
+| Amazon Polly | 1-5M chars/mo | Yes | AWS ecosystem users |
+| Coqui AI | Unlimited | Yes (MPL-2.0) | Privacy, self-hosting, no API costs |
+
+## Recommendations
+
+- **Best Quality**: ElevenLabs (paid plans)
+- **Best Free Tier Volume**: Google Cloud TTS (4M chars/mo)
+- **Best for Privacy/Self-Host**: Coqui AI (open source)
+- **Best for AWS Users**: Amazon Polly
+- **Quick Prototyping**: ElevenLabs free tier

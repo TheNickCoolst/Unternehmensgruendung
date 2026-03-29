@@ -1,0 +1,117 @@
+PAYMENT SOLUTIONS FOR 0 EURO STARTUPS
+======================================
+
+Comparison of payment platforms for founders starting with zero revenue.
+
+--------------------------------------------------------------------------------
+1. LEMON SQUEEZY (RECOMMENDED - LOWEST THRESHOLD)
+--------------------------------------------------------------------------------
+Website: https://www.lemonsqueezy.com
+
+Pricing: 5% + 50¢ per transaction
+Monthly Fee: FREE (no trial, no contract, no risk)
+Minimum: None - free to start
+
+Key Advantages:
+- Free to start - no credit card required
+- No monthly fees ever
+- Merchant of Record (handles all tax compliance)
+- AI fraud protection included
+- Email marketing FREE up to 500 subscribers
+- Pay What You Want pricing option
+- Payouts twice a month via bank wire or PayPal
+- 130+ currencies supported
+
+Best for: Digital products, SaaS, courses, memberships
+
+--------------------------------------------------------------------------------
+2. PADDLE
+--------------------------------------------------------------------------------
+Website: https://www.paddle.com
+
+Pricing: 5% + 50¢ per transaction
+Monthly Fee: FREE (no migration fees, monthly fees, or hidden extras)
+Minimum: None to start
+
+Key Advantages:
+- Merchant of Record (tax compliance included)
+- Fraud protection included
+- Customer support included
+- No lock-in periods
+
+Note: Products under $10 require custom pricing
+
+Best for: SaaS, software, digital products
+
+--------------------------------------------------------------------------------
+3. STRIPE
+--------------------------------------------------------------------------------
+Website: https://stripe.com
+
+Pricing: 1.5% + €0.25 (EEA cards) / 2.5% + €0.25 (UK cards)
+Monthly Fee: FREE (no setup, monthly, or hidden fees)
+Minimum: None to start
+
+Key Advantages:
+- No monthly fees
+- Pay-as-you-go pricing
+- 195 countries, 135+ currencies
+- 100+ payment methods
+- Extensive integrations
+
+Disadvantages:
+- Higher percentage fees than MoR competitors
+- Tax compliance NOT included (requires separate Stripe Tax product)
+- No free tier for startups - startup program requires venture-backed status
+
+Best for: Businesses with higher volume or need full control
+
+--------------------------------------------------------------------------------
+4. GUMROAD
+--------------------------------------------------------------------------------
+Website: https://gumroad.com
+
+Pricing: 10% + $0.50 (direct links) / 30% (marketplace discovery)
+Monthly Fee: FREE (no monthly charges)
+Minimum: None to start
+
+Key Advantages:
+- Free to start
+- Merchant of Record since Jan 2025 (tax handling included)
+- Simple pricing model
+
+Disadvantages:
+- HIGHEST fees (10% vs 5% competitors)
+- No free email marketing
+- Limited features compared to competitors
+
+Best for: Individual creators, not recommended for startups
+
+--------------------------------------------------------------------------------
+RANKING FOR 0 EURO STARTUPS
+--------------------------------------------------------------------------------
+
+1. LEMON SQUEEZY     ★★★★★ Best overall - lowest barrier to entry
+   - Free to start, email marketing included, tax handled
+
+2. PADDLE            ★★★★☆ Close second, slightly higher cost for features
+   - Same fee but no free email marketing
+
+3. STRIPE            ★★★☆☆ No monthly fees but higher % + tax extra
+   - Better for high-volume businesses needing flexibility
+
+4. GUMROAD           ★★☆☆☆ Highest fees (10-30%)
+   - Only for individual creators
+
+--------------------------------------------------------------------------------
+KEY TAKEAWAY
+--------------------------------------------------------------------------------
+
+For a 0 euro startup: Start with LEMON SQUEEZY
+- Free to begin (no credit card needed)
+- Only pays 5% + 50¢ when you make a sale
+- All tax compliance handled
+- Email marketing included (free up to 500 subscribers)
+- Best option for digital products, SaaS, courses
+
+Sources: Respective provider pricing pages (March 2026)
